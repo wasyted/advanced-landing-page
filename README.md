@@ -44,3 +44,33 @@ Start the server
 **FrontEnd:** HTML, SCSS, JavaSript
 
 **Minification and SCSS Compiler:** Gulp
+
+## Project Structure
+
+advanced-landing-project/
+│── index.html
+│
+├── /scss
+│   ├── main.scss
+│   ├── _variables.scss
+│   ├── _globals.scss
+│   ├── _layout.scss
+│   ├── _base.scss
+│   ├── /components
+│   ├── /pages
+│       └── _base.scss
+│
+├── /css
+│
+├── /js
+│   ├── api.js
+│   ├── ui.js
+│   ├── main.js
+│   └── utils.js
+├── /data
+│   ├── featured.js
+│   ├── recommended.js
+│   └── listings.json
+│
+├── gulpfile.js
+└── package.json
